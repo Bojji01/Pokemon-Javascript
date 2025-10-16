@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="Bojji">
+        <meta name="description" content="learning html/css/js">
+        <title>pokemon.js</title>
+
+        <link rel="icon" href="media/Poké_Ball_icon.svg.png" type="image/x-icon">    
+        <link rel="stylesheet" href="main.css" type="text/css">
+    </head>
+
+    <body>
+        <div class="base">
+
+            <div class="pokeinfo_background">
+                <div class="base_hp">
+                    <div id="player_hp" class="player_hp"></div>
+                </div>
+            </div>
+
+            <div class="enemy_pokeinfo_background">
+                <div class="base_enemy_hp">
+                    <div id="enemy_hp" class="enemy_hp"></div>
+                </div>
+            </div>
+
+            <hr class="line_options">
+
+            <div class="background_options">
+                <div class="btnaction_slot" id="btnaction_slot">
+                    <button class="btnaction btn--sk1" id="sk1" data-dmg="10"></button>
+                    <button class="btnaction btn--sk2" id="sk2"></button>
+                    <button class="btnaction btn--sk3" id="sk3" data-dmg="30"></button>
+                    <button class="btnaction btn--sk4" id="sk4" data-dmg="60"></button>
+                </div>
+            </div>
+            <div id='loose' class="loose">YOU LOOSE</div>
+            <div id='win' class="win">YOU WIN</div>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>

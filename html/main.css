@@ -1,0 +1,202 @@
+
+
+body{
+    background-color: #333;
+    color: whitesmoke;
+}
+
+div.base{
+  border-radius: 5px;
+  width: 500px;
+  height: 300px;
+  box-shadow: 0px 6px 18px rgb(0, 0, 0,.40);
+  background-image: url('media/Background_pokemon.png');
+}
+div.enemy_pokeinfo_background{
+  background-image: url('media/background_pokemonifo_enemy.png');
+  width: 210px;
+  height: 100px;
+  background-repeat: no-repeat;
+  position: fixed;
+  top: 15px;
+}
+div.pokeinfo_background{
+  width: 150px;
+  height: 100px;
+  border: none;
+  margin-left: 350px;
+  margin-top: 100px;
+  background-image: url('media/background_pokemonifo.png');
+  background-repeat: no-repeat;
+  position: fixed;
+}
+
+hr.line_options{
+  position: fixed;
+  top: 185px;
+  width: 500px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  box-shadow: 0px 6px 18px rgb(0, 0, 0,.40);
+}
+
+div.background_options{
+  position: fixed;
+  top: 195px;
+  width: 500px;
+  height: 120px;
+  background-image: url('media/backgroun_options.png');
+  background-repeat: no-repeat;
+}
+
+div.btnaction_slot{
+  /* position slot*/
+  top: 210px;
+  /* size slot*/
+  width: 230px;
+  height: 100px;
+  /*border slot */
+  background-image: url('media/background_slotbtn.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  position: fixed;
+  /*button position grid*/
+  display: grid;
+  grid-template-columns: min-content min-content; /*min-content == minumun space btn*/
+  grid-template-rows: min-content min-content;
+  gap: 4px 2px;
+  left: 20px;
+  
+}
+
+button.btnaction{
+  border: none;
+  width: 90px;
+  height: 35px;
+  position: relative;
+  top: 12px;
+  left: 19px;
+  background-repeat: no-repeat;
+}
+
+
+/* button backgrounds*/ 
+.btn--sk1{
+  background-image: url('media/button_normal.png');
+}
+.btn--sk1:hover{
+  background-image: url('media/button_normal_hover.png');
+}
+
+.btn--sk2{
+  background-image: url('media/button_psychict.png');
+}
+.btn--sk2:hover{
+  background-image: url('media/button_psychict_hover.png');
+}
+
+.btn--sk3{
+  background-image: url('media/button_steel.png');
+}
+.btn--sk3:hover{
+  background-image: url('media/button_steel_hover.png');
+}
+
+.btn--sk4{
+  background-image: url('media/button_thunder.png');
+}
+.btn--sk4:hover{
+  background-image: url('media/button_thunder_hover.png');
+}
+
+/* enemy hp bar */
+
+div.base_enemy_hp{
+  background-image: url('media/hp_bar.png') ;
+  width: 130px;
+  height: 20px;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
+div.enemy_hp{
+  width: 91px;
+  height: 7px;
+  margin-left: 32px;
+  margin-top: 7px;
+  background-color: #333;
+  background-repeat: no-repeat;
+  position: fixed;
+  --enemy_hp: 100;
+  --enemy_hue: calc(var(--enemy_hp) * 1.2);
+  
+}
+
+div.enemy_hp::before{
+  content: '';
+  display: block;
+  height: 100%;
+  width: calc(var(--enemy_hp) * 1%);
+  background: hsl(var(--enemy_hue)90% 45%);
+  transition: width .1s linear, background-color ,0.2s linear;
+}
+
+/* win text */
+div.win{
+  font-size: 50px;
+  color: rgb(0, 0, 0);
+  text-shadow: 2px 2px 4px #000000;
+  position: fixed;
+  top: 100px;
+  left: 150px;
+  opacity: 0;
+}
+
+div.win.show{
+  opacity: 1;
+  transition: opacity 1s ease-in;
+}
+
+div.loose{
+  font-size: 50px;
+  color: rgb(0, 0, 0);
+  text-shadow: 2px 2px 4px #000000;
+  position: fixed;
+  top: 100px;
+  left: 150px;
+  opacity: 0;
+}
+
+div.loose.show{
+  opacity: 1;
+  transition: opacity 1s ease-in;
+}
+
+div.base_hp{
+  background-image: url('media/hp_bar_player.png') ;
+  width: 110px;
+  height: 15px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+
+div.player_hp{
+  width: 80px;
+  height: 7px;
+  margin-left: 27px;
+  margin-top: 5px;
+  background-color: #333;
+  background-repeat: no-repeat;
+  position: fixed;
+  --player_hp: 100;
+  --player_hue: calc(var(--player_hp) * 1.2);
+}
+
+div.player_hp:before{
+  content: '';
+  display: block;
+  height: 100%;
+  width: calc(var(--player_hp) * 1%);
+  background: hsl(var(--player_hue)90% 45%);
+  transition: width .1s linear, background-color ,0.2s linear;
+}
